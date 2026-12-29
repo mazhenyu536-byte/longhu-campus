@@ -1,0 +1,8 @@
+*.blend1
+animation/study/
+animation/color/
+animation/sample/
+animation/order.txt
+*.wav
+*.mp4
+__pycache__/

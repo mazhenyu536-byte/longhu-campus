@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Place,STZhongsong,95,&H00FCFCFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,13,0,1,0,0,5,0,0,0,1
+Style: Detail,Microsoft YaHei,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,6,0,1,0,0,5,0,0,0,1
+Style: Mark,Bahnschrift,22,&H00C6E5FF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,5,0,1,0,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:44.82,0:00:47.98,Place,,0,0,0,,{\move(967,524,967,496,0,1100)\fad(680,550)}郑州经贸学院
+Dialogue: 0,0:00:45.05,0:00:47.90,Detail,,0,0,0,,{\pos(965,593)\fad(540,490)\fsp10}龙湖校区
+Dialogue: 0,0:00:45.18,0:00:47.86,Mark,,0,0,0,,{\pos(963,650)\fad(540,480)\fs20}LONGHU CAMPUS
